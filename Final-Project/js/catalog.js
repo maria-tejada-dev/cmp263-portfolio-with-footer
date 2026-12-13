@@ -1,0 +1,1 @@
+const catalog = {"lip": {"name": "Cranberry Lip Tint", "price": 18}, "blush": {"name": "Rosewood Blush", "price": 24}, "serum": {"name": "Ballet Slipper Serum", "price": 28}, "cream": {"name": "Strawberry Milk Cream", "price": 26}, "oil": {"name": "Plum Shine Hair Oil", "price": 22}, "mask": {"name": "Rose Ritual Hair Mask", "price": 30}};

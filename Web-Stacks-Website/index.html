@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A comparison of MEAN, MERN, MEVN, LAMP, and MENG web development stacks.">
+  <title>Web Development Stack Comparison</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <p class="eyebrow">WEB DEVELOPMENT RESEARCH</p>
+    <h1>Choosing a Web Development Stack</h1>
+    <p class="intro">A comparison of MEAN, MERN, MEVN, LAMP, and the optional MENG stack.</p>
+    <nav aria-label="Main navigation">
+      <a href="#comparison">Compare</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#details">Stack details</a>
+      <a href="#works-cited">Works Cited</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="comparison" class="content-section">
+      <h2>Four-Column Comparison Chart</h2>
+      <p class="section-lead">The four main stacks are compared below. MENG is covered separately as a bonus because the acronym is not as standardized as the other names.</p>
+      <div class="table-wrap" role="region" aria-label="Scrollable stack comparison table" tabindex="0">
+        <table>
+          <caption>MEAN vs. MERN vs. MEVN vs. LAMP</caption>
+          <thead>
+            <tr>
+              <th scope="col">MEAN</th>
+              <th scope="col">MERN</th>
+              <th scope="col">MEVN</th>
+              <th scope="col">LAMP</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Components</th>
+              <td>MongoDB, Express, Angular, Node.js</td>
+              <td>MongoDB, Express, Vue, Node.js</td>
+              <td>Linux, Apache, MySQL/MariaDB, PHP</td>
+            </tr>
+            <tr>
+              <th scope="row">Front end</th>
+              <td>Angular, a full-featured web application framework</td>
+              <td>Vue, a progressive JavaScript framework</td>
+              <td>Often HTML, CSS, and JavaScript rendered with PHP</td>
+            </tr>
+            <tr>
+              <th scope="row">Server / application layer</th>
+              <td>Node.js with Express</td>
+              <td>Node.js with Express</td>
+              <td>Apache serves requests; PHP commonly runs server-side logic</td>
+            </tr>
+            <tr>
+              <th scope="row">Database</th>
+              <td>MongoDB, a document-oriented NoSQL database</td>
+              <td>MongoDB, a document-oriented NoSQL database</td>
+              <td>MySQL or MariaDB, relational SQL databases</td>
+            </tr>
+            <tr>
+              <th scope="row">Main language</th>
+              <td>JavaScript / TypeScript</td>
+              <td>JavaScript / TypeScript</td>
+              <td>PHP plus SQL, HTML, CSS, and JavaScript</td>
+            </tr>
+            <tr>
+              <th scope="row">Typical strengths</th>
+              <td>Structured tools for larger, feature-rich single-page apps</td>
+              <td>Reusable UI components and a flexible React ecosystem</td>
+              <td>Mature, widely supported server-side website architecture</td>
+            </tr>
+            <tr>
+              <th scope="row">Possible trade-off</th>
+              <td>Angular has more concepts and conventions to learn</td>
+              <td>Developers may need to choose additional libraries and patterns</td>
+              <td>Uses multiple languages and server-side deployment/configuration</td>
+            </tr>
+            <tr>
+              <th scope="row">Good fit when…</th>
+              <td>A team wants an opinionated, structured JavaScript framework</td>
+              <td>A team prefers React for interactive, component-based interfaces</td>
+              <td>A project needs traditional dynamic websites and SQL data</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note"><strong>Note:</strong> These are common configurations, not strict rules. Applications can replace individual components, and the best choice depends on requirements, skills, hosting, security, and maintenance needs.</p>
+    </section>
+
+    <section id="highlights" class="content-section">
+      <h2>Quick Highlights of Comparison and Contrast</h2>
+      <ul class="highlights">
+        <li><strong>MEAN, MERN, and MEVN share three technologies:</strong> MongoDB, Express, and Node.js. Their main difference is the front-end tool: Angular, React, or Vue.</li>
+        <li><strong>MEAN emphasizes a more integrated framework:</strong> Angular includes many built-in conventions and tools useful for structured applications.</li>
+        <li><strong>MERN centers on React:</strong> React is a UI library built around reusable components; a project often adds routing and other tools as needed.</li>
+        <li><strong>MEVN centers on Vue:</strong> Vue is designed to be incrementally adoptable and can scale from small enhancements to full applications.</li>
+        <li><strong>LAMP has a different architecture:</strong> it combines a Linux operating system, Apache web server, a relational database, and commonly PHP for server-side code.</li>
+        <li><strong>Database difference matters:</strong> MongoDB stores document-style data, while MySQL/MariaDB organize relational data in tables and use SQL.</li>
+      </ul>
+    </section>
+
+    <section id="details" class="content-section">
+      <h2>Stack Details and Components</h2>
+
+      <article class="stack-card">
+        <h3>MEAN: MongoDB, Express, Angular, Node.js</h3>
+        <p>MEAN is a full-stack JavaScript-oriented combination. MongoDB stores application data as flexible documents. Express provides routing and middleware for the server-side API. Angular builds the client interface and provides a broad framework with conventions for developing larger applications. Node.js runs JavaScript on the server.</p>
+        <p>Because the main application layers use JavaScript or TypeScript and exchange JSON, MEAN can make it easier to share development patterns across the front end and back end. Its structure can be useful for complex single-page applications, but Angular’s broad feature set can take time to learn.</p>
+        <p class="source-line">Research: <a href="https://www.mongodb.com/resources/languages/mean-stack">MongoDB, “What Is the MEAN Stack?”</a></p>
+      </article>
+
+      <article class="stack-card">
+        <h3>MERN: MongoDB, Express, React, Node.js</h3>
+        <p>MERN uses the same database and server technologies as MEAN, but uses React for the user interface. React builds interfaces from reusable components and updates the interface as application data changes. Express and Node.js handle server requests and API logic, while MongoDB stores persistent data.</p>
+        <p>MERN is a common choice for interactive web applications where a team wants React’s component model and ecosystem. React is a library rather than a complete application framework, so teams commonly select additional tools for routing, data fetching, and state management.</p>
+        <p class="source-line">Research: <a href="https://www.mongodb.com/resources/languages/mern-stack">MongoDB, “MERN Stack Explained.”</a> and <a href="https://www.mongodb.com/resources/languages/mern-stack-tutorial">MongoDB, “How To Use MERN Stack: A Complete Guide.”</a></p>
+      </article>
+
+      <article class="stack-card">
+        <h3>MEVN: MongoDB, Express, Vue, Node.js</h3>
+        <p>MEVN replaces Angular or React with Vue. Vue is a progressive JavaScript framework for building user interfaces with declarative rendering and reactive data. Like the other JavaScript stacks, Express and Node.js can provide the API and server layer, and MongoDB can store the data.</p>
+        <p>Vue can be introduced gradually into an existing page or used to build a full single-page application. This flexibility may appeal to developers who want a clear component approach without adopting every feature of a larger framework immediately. As with any stack, larger projects still need good decisions about architecture, testing, and security.</p>
+        <p class="source-line">Research: <a href="https://vuejs.org/guide/introduction">Vue.js, “Introduction.”</a> and <a href="https://www.mongodb.com/resources/languages/mean-stack">MongoDB, “What Is the MEAN Stack?”</a></p>
+      </article>
+
+      <article class="stack-card">
+        <h3>LAMP: Linux, Apache, MySQL/MariaDB, PHP</h3>
+        <p>LAMP is a traditional open-source web stack. Linux is the operating system; Apache HTTP Server receives and serves web requests; MySQL or MariaDB stores relational data; and PHP commonly generates dynamic pages or processes application logic on the server. The database layer uses tables and SQL rather than MongoDB’s document model.</p>
+        <p>LAMP has long been used for database-driven websites and content management systems. Its components are mature and widely documented. A developer may need to work across PHP, SQL, configuration, and front-end languages, while JavaScript stacks can use JavaScript across more of the application. LAMP remains useful when the hosting environment and project requirements fit its model.</p>
+        <p class="source-line">Research: <a href="https://developers.redhat.com/learning/learn:rhel:build-hardened-lamp-stack-and-deploy-it-image-mode-red-hat-enterprise-linux">Red Hat, “Build a Hardened LAMP Stack and Deploy It in Image Mode for Red Hat Enterprise Linux.”</a> and <a href="https://access.redhat.com/sites/default/files/attachments/deploy-lamp-3.pdf">Red Hat, “Deploy LAMP.”</a></p>
+      </article>
+
+      <aside class="bonus">
+        <h3>Bonus: MENG</h3>
+        <p><strong>MENG is not a universally standardized stack acronym.</strong> In some learning or project contexts it may be used to mean MongoDB, Express, Node.js, and GraphQL. Under that interpretation, MongoDB stores data, Express and Node.js run the server, and GraphQL provides a query language and API runtime through which clients request data. GraphQL does not itself replace Node.js or the database, and the acronym may mean something different in another course. Confirm the intended expansion with your instructor before treating it as a fixed definition.</p>
+        <p class="source-line">Related research: <a href="https://www.apollographql.com/docs/deploy-preview/e0e8a8504a18a502cb40/apollo-server/integrations/mern">Apollo GraphQL, “Teaching the MERN Stack to Speak GraphQL.”</a></p>
+      </aside>
+    </section>
+
+    <section class="content-section">
+      <h2>Conclusion</h2>
+      <p>MEAN, MERN, and MEVN share a JavaScript-centered back end and MongoDB database, but differ in their front-end technology. LAMP combines Linux, Apache, a relational database, and PHP and is often suited to traditional database-driven websites. No stack is best for every project: developers should compare the required features, their team’s experience, hosting options, and long-term maintenance before choosing.</p>
+    </section>
+
+    <section id="works-cited" class="content-section works-cited">
+      <h2>Works Cited</h2>
+      <p class="section-lead">Entries are formatted in an MLA-style web citation format. The linked titles open the research resources.</p>
+      <ol>
+        <li>Apollo GraphQL. “Teaching the MERN Stack to Speak GraphQL.” <em>Apollo GraphQL Documentation</em>, <a href="https://www.apollographql.com/docs/deploy-preview/e0e8a8504a18a502cb40/apollo-server/integrations/mern">www.apollographql.com/docs/deploy-preview/e0e8a8504a18a502cb40/apollo-server/integrations/mern</a>. Accessed 17 Oct. 2026.</li>
+        <li>MongoDB. “How To Use the MERN Stack: A Complete Guide.” <em>MongoDB</em>, <a href="https://www.mongodb.com/resources/languages/mern-stack-tutorial">www.mongodb.com/resources/languages/mern-stack-tutorial</a>. Accessed 17 Oct. 2026.</li>
+        <li>MongoDB. “MERN Stack Explained.” <em>MongoDB</em>, <a href="https://www.mongodb.com/resources/languages/mern-stack">www.mongodb.com/resources/languages/mern-stack</a>. Accessed 17 Oct. 2026.</li>
+        <li>MongoDB. “What Is the MEAN Stack?” <em>MongoDB</em>, <a href="https://www.mongodb.com/resources/languages/mean-stack">www.mongodb.com/resources/languages/mean-stack</a>. Accessed 17 Oct. 2026.</li>
+        <li>Red Hat. “Build a Hardened LAMP Stack and Deploy It in Image Mode for Red Hat Enterprise Linux.” <em>Red Hat Developer</em>, <a href="https://developers.redhat.com/learning/learn:rhel:build-hardened-lamp-stack-and-deploy-it-image-mode-red-hat-enterprise-linux">developers.redhat.com/learning/learn:rhel:build-hardened-lamp-stack-and-deploy-it-image-mode-red-hat-enterprise-linux</a>. Accessed 17 Oct. 2026.</li>
+        <li>Red Hat. “Deploy LAMP.” <em>Red Hat</em>, <a href="https://access.redhat.com/sites/default/files/attachments/deploy-lamp-3.pdf">access.redhat.com/sites/default/files/attachments/deploy-lamp-3.pdf</a>. Accessed 17 Oct. 2026.</li>
+        <li>Vue.js. “Introduction.” <em>Vue.js Guide</em>, <a href="https://vuejs.org/guide/introduction">vuejs.org/guide/introduction</a>. Accessed 17 Oct. 2026.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Web Development Stack Comparison</p>
+    <p>Research-based educational project. External resources are linked in the Works Cited section.</p>
+  </footer>
+</body>
+</html>
